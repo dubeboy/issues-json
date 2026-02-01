@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "Login button not responding",
+    "description": "Tapping the login button does nothing on Android devices.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "alex",
+    "createdAt": "2025-01-12T09:45:00Z",
+    "updatedAt": null,
+    "closedAt": null
+  },
+  {
+    "id": 2,
+    "title": "Profile image not loading",
+    "description": null,
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": null,
+    "createdAt": "2025-01-10T14:20:00Z",
+    "updatedAt": "2025-01-11T08:05:00Z",
+    "closedAt": null
+  },
+  {
+    "id": 3,
+    "title": "Crash on app launch",
+    "description": "App crashes immediately after splash screen on iOS 17.",
+    "status": "closed",
+    "priority": "critical",
+    "assignee": "maria",
+    "createdAt": "2025-01-05T18:02:00Z",
+    "updatedAt": "2025-01-06T10:15:00Z",
+    "closedAt": "2025-01-06T10:15:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Settings screen text overflow",
+    "description": "Long text overlaps on smaller screen sizes.",
+    "status": "open",
+    "priority": null,
+    "assignee": null,
+    "createdAt": "2025-01-14T11:30:00Z",
+    "updatedAt": null,
+    "closedAt": null
+  }
+]
